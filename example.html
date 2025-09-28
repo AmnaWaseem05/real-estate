@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filter Search</title>
+    <style>
+        /* Add your styles here */
+        .search-container {
+            margin-bottom: 15px;
+        }
+
+        .search-input {
+            margin-bottom: 10px;
+        }
+
+        .item-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .item-list li {
+            border: 1px solid #ccc;
+            padding: 8px;
+            margin-bottom: 5px;
+        }
+        .dropdown-container {
+  margin: 20px;
+}
+
+/* Style the select dropdown */
+select {
+  padding: 8px;
+  font-size: 16px;
+}
+
+/* Style the dropdown arrow */
+select::-ms-expand {
+  display: none;
+}
+
+select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+/* Style the dropdown options */
+option {
+  padding: 8px;
+}
+
+    </style>
+</head>
+<body>
+
+    <div class="search-container">
+        <!-- Add multiple search inputs with different IDs -->
+        <input type="text" class="search-input"  placeholder="Search 1...">
+        <input type="text" class="search-input" placeholder="Search 2...">
+        <input type="text"  class="search-input" placeholder="Search 2...">
+       
+    </div>
+
+    <span class="item-list">
+        <p class="searching">Item 1 house<p>
+        <p class="searching">Item 2 flat</p>
+        <p class="searching">Item 3 rent<p>
+        <!-- Add more items as needed -->
+    <spab>
+
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <title>Dropdown Example</title>
+</head>
+<body>
+
+  
+
+</body>
+</html>
+
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Get all search input elements
+            var searchInputs = document.querySelectorAll('.search-input');
+            var itemList = document.querySelector('.item-list');
+
+            // Add input event listeners to each search input
+            searchInputs.forEach(function (searchInput) {
+                searchInput.addEventListener('input', function () {
+                    // Get the user input and convert it to lowercase for case-insensitive search
+                    var searchTerm = searchInput.value.toLowerCase();
+
+                    // Get all list items
+                    var items = itemList.getElementsByClassName('searching');
+
+                    // Loop through each item and hide/show based on the search term
+                    for (var i = 0; i < items.length; i++) {
+                        var itemText = items[i].textContent.toLowerCase();
+                        if (itemText.includes(searchTerm) || searchTerm === '') {
+                            items[i].style.display = 'block';
+                        } 
+                        else {
+                            items[i].style.display = 'none';
+                        }
+                    }
+                });
+            });
+        });
+
+
+
+    </script>
+</body>
+</html>

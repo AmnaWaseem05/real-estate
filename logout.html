@@ -1,0 +1,23 @@
+ <?php
+session_start();
+
+// Unset all session variables
+$_SESSION = array();
+
+// Destroy the session
+session_destroy();
+
+// Redirect to the login page or any other appropriate page
+echo '<div class="alert alert-primary alert-dismissible fade show" role="alert">
+<strong>Congratulation!</strong>Logged out succesfully
+<button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+</div>';
+
+
+
+  header('Refresh:1 ; URL=index.php');
+  exit();
+
+?> 
+
+
